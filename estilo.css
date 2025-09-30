@@ -1,0 +1,141 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(img/fondo.jpg);
+}
+#contenedor{
+    width: 90%;
+    margin:25px auto;
+}
+#logo{
+    height: 150px;
+    border-radius: 50%;
+}
+#cabecera{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom-style: solid;
+    border-bottom-color: black;
+    border-width: 2px;
+    margin: 10px;
+    padding: 10px;
+}
+#cabecera p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    color:rgb(0, 179, 255);
+    font-weight: 700;
+    background-color: white;
+    text-shadow: 5px 5px 10px gray;
+}
+#autor{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: smaller;
+    font-weight: 600;
+    font-style: oblique;
+    display: block;          /*bloque*/
+    width: fit-content;      /*solo ocupa lo que mide el texto*/
+    margin-left: auto;       /*empuja hacia la derecha */
+    padding: 3px;
+    background-color: white;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    font-style: oblique;
+    font-weight: 750;
+    text-decoration: underline;
+}
+#intro p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+}
+#definiciones,#analogia{
+    border: 3px solid black;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#definiciones p, #analogia p{
+    margin: 10px;
+}
+#definiciones ul, #analogia ul{
+    border: 2px solid gray;
+    margin:5px;
+}
+#definiciones h2, #analogia h2{
+    color:white;
+    font-size: large;
+}
+#caja1{
+    background-color: rgb(242, 237, 231);
+}
+#caja2{
+    background-color: rgb(211, 237, 245);
+}
+#caja3{
+    background-color: rgb(214, 247, 228);
+}
+#caja1 h2{
+    background-color: rgb(255, 94, 0);
+    padding: 5px;
+    margin:10px;
+    text-align: center;
+}
+#caja2 h2{
+    background-color: blue;
+    padding: 5px;
+    margin:10px;
+    text-align: center;
+}
+#caja3 h2{
+    background-color: rgb(59, 161, 59);
+    padding: 5px;
+    margin:10px;
+    text-align: center;
+}
+#html {
+    width: 30%;
+    height: auto;
+    display: block;
+    margin:0 auto;
+}
+#css {
+    width: 30%;
+    height: auto;
+    display: block;
+    margin:0 auto;
+}
+#js {
+    width: 30%;
+    height: auto;
+    display: block;
+    margin:0 auto;
+}
+#casa {
+    width: 50%;
+    display: block;
+    margin:20px auto;
+    box-shadow: 5px 5px 10px gray;
+}
+#pie {
+    border-top-style: solid;
+    border-top-color: black;
+    border-width: 2px;
+    padding:15px
+}
+#frase{
+    background-color: white;
+    box-shadow: 5px 5px 10px gray;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: oblique;
+    border-radius: 5%;
+    padding: 15px;
+}
